@@ -1,9 +1,12 @@
+import io
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from decimal import Decimal
 from pathlib import Path
+from unittest.mock import patch
 
-from baby_inventory import CATEGORIES, Inventory, Item
+from baby_inventory import CATEGORIES, Inventory, Item, _choose_menu
 
 
 class InventoryTests(unittest.TestCase):
@@ -41,6 +44,11 @@ class InventoryTests(unittest.TestCase):
             self.inventory.add(Item("lainnya", "Barang", "Deskripsi", Decimal("10")))
         with self.assertRaises(ValueError):
             self.inventory.add(Item("baju", "Barang", "Deskripsi", Decimal("-1")))
+
+    def test_arrow_keys_move_selection_and_enter_selects(self):
+        with patch("baby_inventory._read_key", side_effect=("down", "enter")):
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(_choose_menu(), "u")
 
 
 if __name__ == "__main__":

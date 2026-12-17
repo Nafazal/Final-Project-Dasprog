@@ -1,0 +1,11 @@
+baju|Jumper Bayi Katun|Jumper lengan pendek bahan katun lembut usia 0-6 bulan|45000
+baju|Setelan Piyama Bayi|Baju tidur bayi adem motif bintang ukuran S-L|65000
+diapers|Popok Perekat NB|Popok sekali pakai ukuran Newborn isi 44 pcs|72000
+diapers|Popok Celana M|Popok celana daya serap tinggi ukuran M isi 34 pcs|85000
+maternity|Bantal Ibu Hamil|Bantal ergonomis bentuk U untuk kenyamanan tidur ibu|185000
+maternity|Korset Pasca Lahiran|Korset penyangga perut bahan breathable|110000
+mainan|Rattle Genggam Bayi|Mainan kerincingan aman bebas BPA warna cerah|35000
+mainan|Playmat Edukasi|Alas bermain empuk dengan mainan gantung sensorik|240000
+asesories|Kaos Kaki Anti Slip|Kaos kaki katun hangat dengan sol karet anti licin|22000
+asesories|Topi Kupluk Bayi|Topi rajut lembut untuk menjaga kehangatan kepala bayi|30000
+diapers|Ukuran Xl|untuk bayi umur 6-12 bulan|50000
